@@ -4,7 +4,7 @@ require("dotenv").config();
 const { addonBuilder, serveHTTP } = require("stremio-addon-sdk");
 
 const TMDB_API_KEY = process.env.TMDB_API_KEY;
-const PORT = 7000;
+const PORT = process.env.PORT || 7000;
 const TMDB_BASE = "https://api.themoviedb.org/3";
 const CINEMETA_BASE = "https://cinemeta-live.strem.io";
 
